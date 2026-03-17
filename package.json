@@ -1,0 +1,21 @@
+{
+  "name": "rounak",
+  "version": "1.0.0",
+  "description": "Starting with Node.js",
+  "license": "ISC",
+  "author": "Rounak",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start":"node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@angular/cli": "^21.2.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "nodemon": "^3.1.14"
+  }
+}
